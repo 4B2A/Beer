@@ -1,9 +1,6 @@
 # 🍺 BEER v0.1 — Native Xbox Series X|S Compatibility Layer for PC
 
-[![Version](https://shields.io)](#)
-[![C++20](https://shields.io)](https://isocpp.org)
-[![Platform](https://shields.io)](https://microsoft.com)
-[![DirectX 12](https://shields.io)](https://microsoft.com)
+
 
 
 **BEER** is an ultra-lightweight, single-file C++20 native translation shim engineered to execute **Xbox One** and **Xbox Series X|S** (`Era OS` / `GDK`) binaries directly on Windows PCs at **100% native hardware speed**—with zero CPU emulation overhead.
