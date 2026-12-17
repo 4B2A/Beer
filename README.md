@@ -5,6 +5,7 @@
 [![Platform](https://shields.io)](https://microsoft.com)
 [![DirectX 12](https://shields.io)](https://microsoft.com)
 
+
 **BEER** is an ultra-lightweight, single-file C++20 native translation shim engineered to execute **Xbox One** and **Xbox Series X|S** (`Era OS` / `GDK`) binaries directly on Windows PCs at **100% native hardware speed**—with zero CPU emulation overhead.
 
 > **Disclaimer:** BEER is designed strictly for running legally owned, unencrypted Xbox GDK/PE game builds and homebrew software on PC. It does not bypass DRM or decrypt console packages.
