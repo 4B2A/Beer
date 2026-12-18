@@ -1,4 +1,4 @@
-# 🍺 BEER v0.1 — Native Xbox Series X|S Compatibility Layer for PC
+# 🍺 BEER v0.2 — Native Xbox Series X|S Compatibility Layer for PC
 
 
 
